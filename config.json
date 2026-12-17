@@ -3,5 +3,6 @@
   "store_url": "",
   "require_subscription": false,
   "grace_days": 7,
-  "message": {}
+  "message": {},
+  "report_email": "letzwuert.support@gmail.com"
 }
